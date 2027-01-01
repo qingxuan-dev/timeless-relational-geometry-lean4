@@ -1,0 +1,33 @@
+NON-COMMERCIAL RESEARCH & CODE LICENSE
+================================================================================
+Copyright (c) 2027 qingxuan-dev. All Rights Reserved for Commercial Uses.
+
+STRICT NON-COMMERCIAL RESTRICTION (严禁商业用途声明)
+--------------------------------------------------------------------------------
+All research manuscripts, theoretical derivations, mathematical reports, figures,
+and PDF monographs in this repository, as well as all Lean 4 formal verification
+source files, are made publicly available SOLELY for personal study, academic
+research, educational discussion, and non-commercial verification.
+
+Any commercial use—including but not limited to incorporating any part of this
+repository into commercial products, paid services, commercial training datasets
+or fee-charging courses, monetized publications, or for-profit distribution—is
+STRICTLY PROHIBITED without prior written permission from the copyright holder.
+
+1. Documentation, Manuscripts, Figures & PDF Monograph:
+   Licensed under the Creative Commons Attribution-NonCommercial 4.0
+   International License (CC BY-NC 4.0).
+   Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+   Under CC BY-NC 4.0, you are free to share and adapt the material for
+   NonCommercial purposes only, provided you give appropriate credit, provide a
+   link to the license, and indicate if changes were made.
+
+2. Lean 4 Formal Verification Source Code (*.lean):
+   Licensed under the PolyForm Noncommercial License 1.0.0.
+   Full license text: https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+   Purpose Limit (Noncommercial Uses Only): You may only use the software for
+   noncommercial purposes (personal study, academic research, nonprofit
+   education, or noncommercial testing and verification).
+================================================================================
